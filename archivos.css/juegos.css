@@ -1,0 +1,29 @@
+.juego {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  background-color: #000;
+  color: #0ff;
+  font-family: 'Press Start 2P', cursive;
+}
+
+.juegoimg img {
+  width: 100%;
+  border: 2px solid #0ff;
+  border-radius: 8px;
+  box-shadow: 0 0 10px #0ff, 0 0 20px #f0f;
+}
+
+.juego1texto {
+  flex: 1;
+}
+
+.juego1texto h2 {
+  color: #f0f;
+  margin-bottom: 10px;
+}
+
+.juego1texto p {
+  line-height: 1.5;
+}

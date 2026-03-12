@@ -1,0 +1,27 @@
+nav {
+  background-color: #111; 
+  padding: 15px 30px;
+  border-bottom: 2px solid #0ff; 
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  color: #0ff;
+  text-decoration: none;
+  font-family: 'Press Start 2P', cursive;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+nav a:hover {
+  color: rgb(129, 235, 182); 
+  text-shadow: 0 0 8px rgb(154, 224, 140), 0 0 15px rgb(30, 255, 0);
+}

@@ -1,0 +1,130 @@
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  header img {
+    width: 100px;
+    height: auto;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .evento {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .evento-img img {
+    width: 100%;
+  }
+
+  .footer-contenedor {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .contacto, .redes, .enlaces {
+    width: 100%;
+  }
+}
+
+@media (min-width: 600px) {
+  nav ul {
+    flex-direction: row;
+    gap: 20px;
+  }
+
+  .evento {
+    flex-direction: column;
+  }
+
+  .evento-img img {
+    width: 80%;
+  }
+
+  .footer-contenedor {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .contacto, .redes, .enlaces {
+    width: 80%;
+  }
+}
+
+@media (min-width: 768px) {
+  .evento {
+    flex-direction: row;
+  }
+
+  .evento.invertido {
+    flex-direction: row-reverse;
+  }
+
+  .evento-img img {
+    width: 50%;
+  }
+
+  .footer-contenedor {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .contacto, .redes, .enlaces {
+    width: 30%;
+  }
+}
+
+@media (min-width: 992px) {
+  header h1 {
+    font-size: xx-small;
+  }
+
+  nav a {
+    font-size: 16px;
+  }
+
+  .evento-info p {
+    font-size: x-small;
+  }
+
+  .footer-contenedor {
+    gap: 40px;
+  }
+}
+
+@media (min-width: 1200px) {
+  header img {
+    width: 180px;
+    height: auto;
+  }
+
+  nav ul {
+    gap: 60px;
+  }
+
+  .evento {
+    gap: 40px;
+  }
+
+  .evento-info h3 {
+    font-size: x-large;
+  }
+
+  .evento-info p {
+    font-size: x-large;
+  }
+
+  .footer-contenedor {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+    header h1 {
+    font-size: xx-large;
+  }
+}

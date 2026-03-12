@@ -1,0 +1,132 @@
+
+@media (max-width: 600px) {
+  .juego {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .juegoimg img {
+    width: 100%;
+  }
+
+  .juego1texto {
+    width: 100%;
+    margin-top: 15px;
+  }
+
+  .footer-contenedor {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .contacto, .redes, .enlaces {
+    width: 100%;
+  }
+
+  .redes ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+@media (min-width: 600px) {
+  .juego {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .juegoimg img {
+    width: 90%;
+  }
+
+  .juego1texto {
+    width: 90%;
+    margin-top: 20px;
+  }
+
+  .footer-contenedor {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 25px;
+  }
+
+  .contacto, .redes, .enlaces {
+    width: 90%;
+  }
+
+  .redes ul {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+}
+
+@media (min-width: 768px) {
+  .juego {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+  }
+
+  .juego.invertido {
+    flex-direction: row-reverse;
+  }
+
+  .juegoimg img {
+    width: 48%;
+  }
+
+  .juego1texto {
+    width: 48%;
+  }
+
+  .footer-contenedor {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+  }
+
+  .contacto, .redes, .enlaces {
+    width: 30%;
+  }
+
+  .redes ul {
+    flex-direction: row;
+    gap: 20px;
+  }
+}
+
+@media (min-width: 992px) {
+  .juego {
+    gap: 40px;
+  }
+
+  .juegoimg img {
+    width: 50%;
+  }
+
+  .juego1texto {
+    width: 50%;
+  }
+
+  .footer-contenedor {
+    gap: 40px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .juego {
+    height: 300px;
+    width: auto;
+    margin: 0 auto;
+  }
+
+  .footer-contenedor {
+    width: auto;
+    margin: 0 auto;
+  }
+}
